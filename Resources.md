@@ -4,5 +4,5 @@
 
 # Git
 * ["The Git Parable"](http://tom.preston-werner.com/2009/05/19/the-git-parable.html)
-* ["Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
 * ["Git Happens"](https://www.youtube.com/watch?v=Dv8I_kfrFWw)
+* ["Git For Ages 4 And Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
