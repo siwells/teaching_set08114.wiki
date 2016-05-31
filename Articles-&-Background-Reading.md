@@ -1,1 +1,2 @@
+* [Repurposing Old Smartphones for Home Automation ](https://www.linux.com/news/repurposing-old-smartphones-home-automation)
 * [Material Design is Different, Not Better](https://medium.com/android-news/material-design-is-different-not-better-87909af6ffe1#.y82hamtma)
